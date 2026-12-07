@@ -1,0 +1,6 @@
+[
+  {"code": "IT101",   "title": "Introduction to Computing", "prerequisite": null,    "capacity": 30},
+  {"code": "IT102",   "title": "Computer Programming 1",   "prerequisite": "IT101", "capacity": 30},
+  {"code": "MATH101", "title": "College Algebra",          "prerequisite": null,    "capacity": 30},
+  {"code": "GE101",   "title": "Understanding the Self",   "prerequisite": null,    "capacity": 1}
+]
